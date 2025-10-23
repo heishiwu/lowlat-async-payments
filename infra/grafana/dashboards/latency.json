@@ -1,0 +1,9 @@
+{
+  "title": "Latency Overview",
+  "panels": [
+    {
+      "type": "timeseries",
+      "title": "P50/P95/P99"
+    }
+  ]
+}
