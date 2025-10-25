@@ -81,8 +81,8 @@ make bench-k6
 ```
 
 ## Baseline Targets
-- **Throughput:** ≥ 1,500 TPS sustained (single node), horizontally scalable.
-- **Latency:** P99 \< 180 ms end-to-end during steady-state; degraded gracefully under bank slowness.
+- **Throughput:** ≥ 5,000 TPS sustained (single node), horizontally scalable.
+- **Latency:** P99 \< 280 ms end-to-end during steady-state; degraded gracefully under bank slowness.
 - **Reliability:** Zero message loss under crash/restart (validated by fault-injection tests).
 - **Reproducibility:** `make bench-*` produces CSV/JSON with summary plots under `/benchmarks/results`.
 
